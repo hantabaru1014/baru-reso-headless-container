@@ -44,6 +44,9 @@ docker run --rm \
 
 `--help` で同じ内容の usage を確認できます。
 
+> [!WARNING]
+> Resonite 2026.12.24.1224 より前のバージョンには、API リクエストのリトライ時に接続がリークし、やがて API リクエストがすべてタイムアウトするようになる不具合があります。`--manifest` や `--branch prerelease` でこれより古いバージョンをビルドする場合は、対策パッチを含む builder image の `0.13.1` を使ってください。
+
 ### builder image の入手
 
 上記の GHCR イメージをそのまま pull できます (public)。手元でビルドしたい場合は `make build.builder` でビルドできます。
