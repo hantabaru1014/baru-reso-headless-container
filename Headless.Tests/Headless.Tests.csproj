@@ -44,7 +44,6 @@
     <Compile Include="../Headless/Events/EventBufferOverflowException.cs" Link="Events/EventBufferOverflowException.cs" />
     <Compile Include="../Headless/Events/SubscriberDroppedException.cs" Link="Events/SubscriberDroppedException.cs" />
     <Compile Include="../Headless/Configuration/ApplicationConfig.cs" Link="Configuration/ApplicationConfig.cs" />
-    <Compile Include="../Headless/Libs/RetryableResponseBufferingHandler.cs" Link="Libs/RetryableResponseBufferingHandler.cs" />
     <Compile Include="../Headless/Libs/EngineHangWatchdog.cs" Link="Libs/EngineHangWatchdog.cs" />
     <Compile Include="../Headless/Libs/TaskAbortExtensions.cs" Link="Libs/TaskAbortExtensions.cs" />
     <Compile Include="../Headless/Libs/WorldDestroyedException.cs" Link="Libs/WorldDestroyedException.cs" />
